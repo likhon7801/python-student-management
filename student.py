@@ -13,3 +13,9 @@ class StudentManager:
 
     def get_students(self):
         return self.students
+    def search_student(self, student_id):
+        for student in self.students:
+          if student["id"] == student_id:
+            return student
+
+        return None
